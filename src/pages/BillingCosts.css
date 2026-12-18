@@ -1,0 +1,103 @@
+.billing-categories {
+  display: flex;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.billing-categories button {
+  padding: 9px 13px;
+  cursor: pointer;
+}
+
+.billing-appointment-picker,
+.billing-appointment-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.billing-appointment-picker label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.billing-appointment-picker input,
+.billing-appointment-picker select {
+  padding: 10px;
+}
+
+.billing-appointment-summary,
+.billing-section,
+.billing-total {
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.billing-appointment-summary div,
+.billing-total p {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.billing-appointment-summary div {
+  flex-direction: column;
+}
+
+.billing-section,
+.billing-total {
+  margin-top: 18px;
+}
+
+.billing-add-item-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  align-items: end;
+}
+
+.billing-add-item-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.billing-add-item-form input,
+.billing-add-item-form select {
+  padding: 9px;
+}
+
+.billing-section h2,
+.billing-total h2 {
+  margin-top: 0;
+}
+
+.billing-total p {
+  margin: 10px 0;
+}
+
+.billing-section input {
+  width: 100px;
+  padding: 7px;
+}
+
+.billing-total input {
+  width: 110px;
+  padding: 7px;
+}
+
+.billing-total button,
+.billing-section button {
+  margin-left: 6px;
+  padding: 7px 10px;
+}
+
+.billing-total .billing-grand-total {
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 1.25rem;
+}

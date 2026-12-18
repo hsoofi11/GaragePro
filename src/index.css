@@ -1,0 +1,67 @@
+/* Theme colours. Every page uses these variables instead of hardcoded colours,
+   so switching the data-theme attribute on <html> restyles the whole site. */
+:root {
+  color-scheme: light;
+  --bg: #f3f3f3;
+  --surface: #ffffff;
+  --surface-muted: #eeeeee;
+  --text: #292929;
+  --text-muted: #666666;
+  --border: #dddddd;
+  --input-border: #bbbbbb;
+  --accent: #dc6d2b;
+  --accent-hover: #b9551e;
+  --accent-text: #a84e1e;
+  --accent-soft: #fff0e5;
+  --brand-mark: #e87932;
+  --error-text: #8b2020;
+  --error-bg: #fff0f0;
+  --focus: #333333;
+  --disabled: #999999;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #15171a;
+  --surface: #1f2226;
+  --surface-muted: #2a2e33;
+  --text: #e6e6e6;
+  --text-muted: #a0a4a8;
+  --border: #33373c;
+  --input-border: #4a4f55;
+  --accent: #dc6d2b;
+  --accent-hover: #e8823f;
+  --accent-text: #f0a06a;
+  --accent-soft: #3a2618;
+  --brand-mark: #e87932;
+  --error-text: #ff9b9b;
+  --error-bg: #3a1d1d;
+  --focus: #e6e6e6;
+  --disabled: #555555;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: var(--text);
+  background: var(--bg);
+  font-family: 'Atkinson Hyperlegible', Arial, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button:focus,
+a:focus {
+  outline: 2px solid var(--focus);
+}

@@ -1,0 +1,124 @@
+.appointment-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.appointment-form h2,
+.appointment-form .full-width-field,
+.appointment-form button {
+  grid-column: 1 / 3;
+}
+
+.appointment-form h2 {
+  margin: 0;
+}
+
+.appointment-form label,
+.appointments-filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 13px;
+}
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea,
+.appointments-filters input,
+.appointments-filters select,
+td select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--input-border);
+  background: var(--surface);
+}
+
+.appointments-filters {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.appointments-filters label {
+  width: 300px;
+}
+
+.appointments-table-container {
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  background: var(--surface-muted);
+}
+
+td small {
+  display: block;
+  margin-top: 4px;
+  color: var(--text-muted);
+}
+
+.new-customer-and-vehicle-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--input-border);
+}
+
+.appointment-service-choice {
+  display: flex;
+  flex-direction: row !important;
+  align-items: center;
+  gap: 8px;
+}
+
+.appointment-form .appointment-service-choice input {
+  width: auto;
+  padding: 0;
+}
+
+@media (max-width: 600px) {
+  .appointment-form,
+  .new-customer-and-vehicle-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .appointment-form h2,
+  .appointment-form .full-width-field,
+  .appointment-form button {
+    grid-column: 1;
+  }
+
+  .appointments-filters {
+    flex-direction: column;
+  }
+
+  .appointments-filters label {
+    width: 100%;
+  }
+
+  .appointments-table-container table {
+    min-width: 650px;
+  }
+
+}

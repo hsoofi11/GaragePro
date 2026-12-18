@@ -1,0 +1,129 @@
+.service-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.service-form h2,
+.service-form .wide-field {
+  grid-column: 1 / -1;
+}
+
+.service-form h2 {
+  margin: 0;
+}
+
+.service-form label,
+.service-filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 13px;
+}
+
+.service-form input,
+.service-form textarea,
+.service-filters input,
+.service-filters select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--input-border);
+  background: var(--surface);
+}
+
+.service-form .form-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.service-form .secondary-button,
+.service-table-wrap .secondary-button {
+  padding: 6px 10px;
+  border: 1px solid var(--input-border);
+  color: var(--text);
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.service-form .secondary-button:hover,
+.service-table-wrap .secondary-button:hover {
+  background: var(--surface-muted);
+}
+
+.service-form .offered-checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.service-form .offered-checkbox input {
+  width: auto;
+}
+
+.price-note {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.service-filters {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.service-filters label {
+  width: 250px;
+}
+
+.service-table-wrap {
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.service-table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+.service-table-wrap th,
+.service-table-wrap td {
+  padding: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.service-table-wrap th {
+  background: var(--surface-muted);
+}
+
+.service-table-wrap td small {
+  display: block;
+  margin-top: 4px;
+  color: var(--text-muted);
+}
+
+.service-table-wrap .selected-row td {
+  background: var(--accent-soft);
+}
+
+@media (max-width: 700px) {
+  .service-form {
+    grid-template-columns: 1fr;
+  }
+
+  .service-filters {
+    flex-direction: column;
+  }
+
+  .service-filters label {
+    width: 100%;
+  }
+}

@@ -1,0 +1,84 @@
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.dashboard-card,
+.dashboard-panel {
+  padding: 15px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.dashboard-card span,
+.dashboard-card strong {
+  display: block;
+}
+
+.dashboard-card span {
+  margin-bottom: 10px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.dashboard-card strong {
+  font-size: 22px;
+}
+
+.dashboard-content-sections {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+}
+
+.dashboard-panel h2 {
+  margin-top: 0;
+  font-size: 17px;
+}
+
+.dashboard-panel h3 {
+  font-size: 14px;
+}
+
+.recent-appointments-table-container {
+  overflow-x: auto;
+}
+
+.recent-appointments-table-container table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.recent-appointments-table-container th,
+.recent-appointments-table-container td {
+  padding: 9px;
+  border-bottom: 1px solid var(--border);
+}
+
+.appointment-status {
+  text-transform: capitalize;
+}
+
+.dashboard-activity-list {
+  padding-left: 20px;
+}
+
+.dashboard-activity-list li {
+  margin-bottom: 10px;
+}
+
+.dashboard-activity-list span {
+  display: block;
+  margin-top: 3px;
+  color: var(--text-muted);
+}
+
+@media (max-width: 800px) {
+  .dashboard-cards,
+  .dashboard-content-sections {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,121 @@
+.inspection-form,
+.inspection-details {
+  margin-bottom: 20px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.inspection-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.inspection-form h2,
+.inspection-form h3,
+.inspection-form .inspection-full-width-field,
+.inspection-vehicle {
+  grid-column: 1 / 3;
+}
+
+.inspection-form h2,
+.inspection-form h3 {
+  margin: 0;
+}
+
+.inspection-form label,
+.previous-inspections-heading label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 13px;
+}
+
+.inspection-form input,
+.inspection-form select,
+.inspection-form textarea,
+.previous-inspections-heading select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--input-border);
+  color: var(--text);
+  background: var(--surface);
+}
+
+.inspection-vehicle {
+  margin: 0;
+}
+
+.inspection-form-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.secondary-button,
+.inspection-row-actions button {
+  padding: 8px 10px;
+  border: 1px solid var(--input-border);
+  color: var(--text);
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.inspection-details-heading,
+.previous-inspections-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.inspection-details h2,
+.previous-inspections-heading h2 {
+  margin-top: 0;
+}
+
+.inspection-table-container {
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.inspection-table-container table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+.inspection-table-container th,
+.inspection-table-container td {
+  padding: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.inspection-table-container th {
+  background: var(--surface-muted);
+}
+
+.inspection-row-actions {
+  display: flex;
+  gap: 5px;
+}
+
+@media (max-width: 600px) {
+  .inspection-form {
+    grid-template-columns: 1fr;
+  }
+
+  .inspection-form h2,
+  .inspection-form h3,
+  .inspection-form .inspection-full-width-field,
+  .inspection-vehicle {
+    grid-column: 1;
+  }
+
+  .previous-inspections-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
